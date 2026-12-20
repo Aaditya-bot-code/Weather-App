@@ -2,6 +2,10 @@
 
 A responsive weather application built using HTML, CSS, and JavaScript that provides current weather information for different cities.
 
+## 📸 Preview
+
+![Weather App Screenshot](screenshots/weather-app.png)
+
 ## ✨ Features
 
 - Displays Delhi weather by default.
